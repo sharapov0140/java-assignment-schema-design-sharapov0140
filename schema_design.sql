@@ -90,7 +90,7 @@ INSERT INTO Interest (title) VALUES
 ('Sports');
 
 -- -- -- Debugging: View inserted Interest data
-SELECT * FROM Interest;
+-- SELECT * FROM Interest;
 
 
 
@@ -107,7 +107,7 @@ INSERT INTO Person_Interest (person_id, interest_id) VALUES
 (19, 2), (19, 3), (19, 4), (19, 5), (19, 6), (19, 7);
 
 -- Debugging: View inserted Person_Interest data
-SELECT * FROM Person_Interest;
+-- SELECT * FROM Person_Interest;
 
 
 
